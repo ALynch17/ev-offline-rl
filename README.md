@@ -13,7 +13,7 @@ We train offline RL controllers that split power between an EV battery and a sup
 
 ## Repository structure
 - `src/evrl/`: ETL, simulator, offline RL, experiments, clustering, benchmark and EDA code
-- `notebooks/`: 01-15, run in order (13 = results analysis, 14 = Kafka demo, 15 = GitHub push)
+- `notebooks/`: 01-14, run in order (13 = results analysis, 14 = Kafka demo)
 - `outputs/`: figures, result tables, trained models, experiment run files
 
 ## Reproducing
