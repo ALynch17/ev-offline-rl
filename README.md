@@ -6,10 +6,11 @@ EECS E6893 Big Data Analytics · Columbia University · Fall 2026 · Group 23
 
 Authors: Alex Lynch, Ala Al-Shargabi, Sam Nawaly Abdella 
 
-Links:
-      Slides: https://docs.google.com/presentation/d/1pYLpp-1PPtxK5gmNXXyqOeFIOoUlhNW4/edit?usp=sharing&ouid=110464894568152717930&rtpof=true&sd=true
-      YouTube:
-      Report: 
+**Links:**
+
+- Slides: https://docs.google.com/presentation/d/1pYLpp-1PPtxK5gmNXXyqOeFIOoUlhNW4/edit?usp=sharing&ouid=110464894568152717930&rtpof=true&sd=true 
+- YouTube: https://...
+- Report: https://...
 ---
 
 ## Table of contents
